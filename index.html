@@ -35,7 +35,7 @@ button:disabled{opacity:.7}
 </form>
 <script>
 (() => {
-  const SEL = 'l/qaSMwaMXpovyAzECXF2w==', TOURS = 600000, V = '1798822183', $ = i => document.getElementById(i), b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+  const SEL = 'l/qaSMwaMXpovyAzECXF2w==', TOURS = 600000, V = '1798822563', $ = i => document.getElementById(i), b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
   const lire = async n => { const r = await fetch(n + '?' + V); if (!r.ok) throw Error('reseau'); return new Uint8Array(await r.arrayBuffer()); };
   // fichier = 12 octets de départ + contenu compressé puis chiffré (AES-256-GCM)
   const ouvrir = async (cle, o) => {
